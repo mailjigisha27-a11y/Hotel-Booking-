@@ -7,6 +7,11 @@ import Footer from './Components/Footer';
 import AllRooms from "./Pages/AllRooms";
 import RoomDetails from './Pages/RoomDetails';
 import MyBooking from './Pages/MyBooking';
+import HotelReg from './Components/HotelReg';
+import Layout from './Pages/hotelOwner/Layout';
+import Dashboard from './Pages/hotelOwner/Dashboard';
+import AddRoom from './Pages/AddRoom';
+import ListRoom from './Pages/ListRoom';
 
 
 const App = () => {
@@ -16,6 +21,7 @@ const App = () => {
   return (
     <div>
      {!isOwnerPath && <Navbar/>}
+     {false && <HotelReg/>}
      <div className='min-h-[70vh]'>
      < Routes>
      <Route path='/'element={<Home/>}/>
@@ -23,6 +29,12 @@ const App = () => {
      <Route path='/room/:id' element ={<RoomDetails/>}/>
      <Route path='/rooms/:id' element={<RoomDetails />} />
       <Route path='/my-bookings'element={<MyBooking/>} />
+      <Route path='/owner' element={<Layout/>}>
+      <Route index element={<Dashboard/>}/>
+      <Route path= "add-room" element={<AddRoom/>}/>
+      <Route path = "list-room" element={<ListRoom/>}/>
+
+      </Route>
      </Routes>
      </div>
      <Footer/>
