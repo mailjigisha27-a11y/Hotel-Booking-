@@ -1,8 +1,7 @@
 import React, { useState } from "react";
 import { assets, roomsDummyData, facilityIcons } from "../assets/assets";
 import { useNavigate } from "react-router-dom";
-import StarRating from "../components/StarRating";
-
+import StarRating from "../Components/starRating";
 const AllRooms = () => {
   const navigate = useNavigate();
   const [openFilters, setOpenFilters] = useState(false);
@@ -73,6 +72,7 @@ const AllRooms = () => {
                   </div>
                 ))}
               </div>
+
 
               <div className="flex items-center justify-between">
                 <p className="text-xl font-medium text-gray-700">
