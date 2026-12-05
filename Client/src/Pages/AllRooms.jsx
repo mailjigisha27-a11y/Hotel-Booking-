@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { assets, roomsDummyData, facilityIcons } from "../assets/assets";
 import { useNavigate } from "react-router-dom";
-import StarRating from "../Components/starRating";
+import StarRating from "../Components/StarRating";
 const AllRooms = () => {
   const navigate = useNavigate();
   const [openFilters, setOpenFilters] = useState(false);
